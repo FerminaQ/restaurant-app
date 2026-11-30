@@ -2,7 +2,7 @@
 
 This page records the staging setup Fermina used to verify and validate the Café Fausse web application, and the tests that were run on it. Testing ran in November 2026 from Fermina's fork of the team repo, [FerminaQ/restaurant-app](https://github.com/FerminaQ/restaurant-app). The fork has the same code as [achu44/restaurant-app](https://github.com/achu44/restaurant-app) (commit `2a30e43`).
 
-The full results are in the team's **Testing Summary**. The bugs found are in the **Bug List to Fix**. Both are in the team's shared Google Drive folder.
+The full results are in [testing-summary.md](testing-summary.md), and the bugs found are in [bug-list-to-fix.md](bug-list-to-fix.md).
 
 ## 1. What "staging" means here
 
@@ -90,7 +90,7 @@ All 12 reservation and newsletter requirements in the SRS were met.
 
 ## 4. Bugs found
 
-All three are low severity, none can be triggered through the website, and all are still open. Details and suggested fixes are in the Bug List to Fix.
+All three are low severity, none can be triggered through the website, and all are still open. Details and suggested fixes are in [bug-list-to-fix.md](bug-list-to-fix.md).
 
 1. `flask seed-demo` crashes when run twice on the same time slot (`backend/app/cli.py`).
 2. A decimal guest count such as 2.7 is accepted by the API and saved as 2 (`backend/app/validation.py`, `clean_guests`).
